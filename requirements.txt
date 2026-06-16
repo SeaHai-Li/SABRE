@@ -1,4 +1,4 @@
-torch
-transformers
-tqdm
-numpy
+﻿torch>=2.0.0
+transformers>=4.40.0
+numpy>=1.22.0
+tqdm>=4.60.0
